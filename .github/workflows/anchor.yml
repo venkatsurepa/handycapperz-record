@@ -1,0 +1,71 @@
+name: anchor
+
+# Stamps the +EV record documents with OpenTimestamps, publishes them here and marks them published in the
+# database; upgrades every proof still waiting for Bitcoin. Runs hourly at :23 (the hourly document of hour H is
+# written at H+70 min; the daily document of day D from 00:05 UTC of D+1), and by hand.
+#
+# Security: schedule and workflow_dispatch only, never a pull_request trigger; actions pinned by SHA; the database
+# password is a secret of the protected environment "record-anchor", passed in env only, never on a command line;
+# the role it unlocks (ev_record_anchor) can run exactly three functions and read nothing else.
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: anchor
+  cancel-in-progress: false
+
+jobs:
+  anchor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: record-anchor
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install the OpenTimestamps client (pinned by hash)
+        run: python -m pip install --require-hashes --no-deps -r requirements.txt
+      - name: Fail closed without the database settings
+        env:
+          RECORD_DB_PASSWORD: ${{ secrets.RECORD_DB_PASSWORD }}
+          PGHOST: ${{ vars.RECORD_DB_HOST }}
+          PGUSER: ${{ vars.RECORD_DB_USER }}
+          RECORD_DB_CA_PEM: ${{ vars.RECORD_DB_CA_PEM }}
+        run: |
+          missing=""
+          [ -n "$RECORD_DB_PASSWORD" ] || missing="$missing secret:RECORD_DB_PASSWORD"
+          [ -n "$PGHOST" ] || missing="$missing var:RECORD_DB_HOST"
+          [ -n "$PGUSER" ] || missing="$missing var:RECORD_DB_USER"
+          [ -n "$RECORD_DB_CA_PEM" ] || missing="$missing var:RECORD_DB_CA_PEM"
+          if [ -n "$missing" ]; then echo "::error::missing:$missing"; exit 1; fi
+      - name: Write the database CA certificate
+        env:
+          RECORD_DB_CA_PEM: ${{ vars.RECORD_DB_CA_PEM }}
+        run: printf '%s\n' "$RECORD_DB_CA_PEM" > "$RUNNER_TEMP/db-ca.pem"
+      - name: Anchor
+        env:
+          RECORD_DB_PASSWORD: ${{ secrets.RECORD_DB_PASSWORD }}
+          PGHOST: ${{ vars.RECORD_DB_HOST }}
+          PGPORT: ${{ vars.RECORD_DB_PORT || '5432' }}
+          PGUSER: ${{ vars.RECORD_DB_USER }}
+          PGDATABASE: ${{ vars.RECORD_DB_NAME || 'postgres' }}
+          PGSSLMODE: verify-full
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export PGSSLROOTCERT="$RUNNER_TEMP/db-ca.pem"
+          git config user.name 'handycapperz-record-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python scripts/anchor.py run
