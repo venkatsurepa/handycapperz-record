@@ -90,7 +90,7 @@ issue.
 In this order:
 
 1. **Create** `venkatsurepa/handycapperz-record` as a public repository.
-2. **Environment** `record-anchor` (Settings → Environments). Restrict it to the `main` branch. Add:
+2. **Environment** `record-anchor` (Settings → Environments). Deployment branches: selected branches, `main` only. Add:
    - Variable `RECORD_DB_HOST`: copy it from the Supabase dashboard, Connect → Session pooler
      (`aws-0-<region>.pooler.supabase.com`). GitHub's runners have no IPv6, and the direct `db.<ref>.supabase.co` host
      is IPv6 only.
@@ -113,3 +113,31 @@ In this order:
 5. **First run:** Actions → anchor → Run workflow. Then check that the run pushed the documents and marked them
    published, and that the day appears in `index.json` and on the page. Leave `main` unprotected until then.
 6. **Then protect `main`:** only the owner and GitHub Actions may push; no force push, no deletion.
+
+## Residual risk of the database login, and changing its password
+
+Besides its three functions, the `ev_record_anchor` login inherits Supabase's default rights on the database's
+outgoing-HTTP extension (the `net` schema): it could queue HTTP requests from the database, and read or change the
+queued requests and their responses, which can hold credentials of other scheduled jobs. These rights cannot be
+revoked for one role. It cannot read or write any HandyCapperz table. The owner accepted this risk on 2026-12-05,
+with these limits:
+
+- the password is only in the `record-anchor` environment's secret, and that environment deploys from `main` only;
+- the workflow runs only on its schedule or by hand, never from a pull request, with every action pinned by SHA;
+- the connection is `verify-full` through the session pooler;
+- the role may hold at most 2 connections, and each statement stops after 60 seconds.
+
+Replacing the direct login with a narrow HTTPS endpoint is planned.
+
+**Changing the password** (routinely, or at once if it may have leaked). Do it away from :23, so that an hourly run
+does not start between the two changes.
+
+1. On your own computer, in a clone of this repository: `python scripts/make_verifier.py`.
+2. Settings → Environments → `record-anchor`: replace the secret `RECORD_DB_PASSWORD` with the `PASSWORD:` value
+   (without the label).
+3. Paste the `ALTER ROLE ev_record_anchor WITH LOGIN PASSWORD 'SCRAM-SHA-256$...';` line into the Supabase SQL
+   editor and run it. The old password stops working at once; the connection limit and the timeout stay.
+4. Close the window. Do not paste either line into a chat, an issue or git.
+5. The database owner checks that the role can still log in, with no special right, a connection limit of 2 and
+   `statement_timeout` 60s, and that no session from before the change remains. Then run the anchor workflow by
+   hand: it must log in and finish green.
