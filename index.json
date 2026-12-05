@@ -1,6 +1,104 @@
 {
- "days": [],
- "hours": [],
+ "days": [
+  {
+   "block_height": null,
+   "config_changes": 0,
+   "day": "2026-12-04",
+   "document_sha256": "accfbeb6cb4ccaf25b48cd49447fd4ae37750fd045fb2512b9f6bb24e198e1a9",
+   "events": 0,
+   "files": {
+    "document": "days/2026/12/04/document.json",
+    "ots": "days/2026/12/04/document.json.ots",
+    "pending_ots": "days/2026/12/04/document.json.pending.ots",
+    "proofs": "days/2026/12/04/proofs.json",
+    "sha256": "days/2026/12/04/document.json.sha256"
+   },
+   "ots_status": "pending",
+   "picks": 12,
+   "published_picks": 0,
+   "stamped_at": "2026-12-05T23:39:48Z"
+  }
+ ],
+ "hours": [
+  {
+   "block_height": null,
+   "document_sha256": "420940767c3da7bb314435487bfe5d1b2e3f9575fcf5ba26ef060ce53873dd66",
+   "files": {
+    "document": "hours/2026/12/05/16/document.json",
+    "ots": "hours/2026/12/05/16/document.json.ots",
+    "pending_ots": "hours/2026/12/05/16/document.json.pending.ots",
+    "sha256": "hours/2026/12/05/16/document.json.sha256"
+   },
+   "hour": "2026-12-05T16:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2026-12-05T23:39:50Z"
+  },
+  {
+   "block_height": null,
+   "document_sha256": "922938522c6ed6205a158ce21aafa6ccd0f1ae79da1c52285de5cdba4d651614",
+   "files": {
+    "document": "hours/2026/12/05/17/document.json",
+    "ots": "hours/2026/12/05/17/document.json.ots",
+    "pending_ots": "hours/2026/12/05/17/document.json.pending.ots",
+    "sha256": "hours/2026/12/05/17/document.json.sha256"
+   },
+   "hour": "2026-12-05T17:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2026-12-05T23:39:52Z"
+  },
+  {
+   "block_height": null,
+   "document_sha256": "096904b845bf495b550ca55f4f7967185ce21725734560d12f3fb603d45a6aa6",
+   "files": {
+    "document": "hours/2026/12/05/18/document.json",
+    "ots": "hours/2026/12/05/18/document.json.ots",
+    "pending_ots": "hours/2026/12/05/18/document.json.pending.ots",
+    "sha256": "hours/2026/12/05/18/document.json.sha256"
+   },
+   "hour": "2026-12-05T18:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2026-12-05T23:39:53Z"
+  },
+  {
+   "block_height": null,
+   "document_sha256": "dcd15ab066d33ef2c8c83f5eeb6ddb55c025e5ca8ba1d41b544b1b7fc2452b24",
+   "files": {
+    "document": "hours/2026/12/05/19/document.json",
+    "ots": "hours/2026/12/05/19/document.json.ots",
+    "pending_ots": "hours/2026/12/05/19/document.json.pending.ots",
+    "sha256": "hours/2026/12/05/19/document.json.sha256"
+   },
+   "hour": "2026-12-05T19:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2026-12-05T23:39:55Z"
+  },
+  {
+   "block_height": null,
+   "document_sha256": "f3028e8bbe13bb9fa5882999404b4d9f1dd40ba8dc5dc9325ff61060d6b2be5c",
+   "files": {
+    "document": "hours/2026/12/05/20/document.json",
+    "ots": "hours/2026/12/05/20/document.json.ots",
+    "pending_ots": "hours/2026/12/05/20/document.json.pending.ots",
+    "sha256": "hours/2026/12/05/20/document.json.sha256"
+   },
+   "hour": "2026-12-05T20:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2026-12-05T23:39:57Z"
+  },
+  {
+   "block_height": null,
+   "document_sha256": "69ab2acc2e36776e918b67ce805422afa9f15941c9eaf2137523e3f1823e142a",
+   "files": {
+    "document": "hours/2026/12/05/22/document.json",
+    "ots": "hours/2026/12/05/22/document.json.ots",
+    "pending_ots": "hours/2026/12/05/22/document.json.pending.ots",
+    "sha256": "hours/2026/12/05/22/document.json.sha256"
+   },
+   "hour": "2026-12-05T22:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2026-12-05T23:39:59Z"
+  }
+ ],
  "repo": "https://github.com/venkatsurepa/handycapperz-record",
  "v": 1
 }
