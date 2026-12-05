@@ -87,19 +87,28 @@ issue.
 
 ## Owner setup (once)
 
-1. **The role's login** (done out of band; the password is never in git, a packet or a log). Generate a SCRAM
-   verifier locally and run `ALTER ROLE ev_record_anchor LOGIN PASSWORD '<SCRAM-SHA-256$...>'` in the Supabase SQL
-   editor.
-2. **Environment** `record-anchor` (Settings → Environments). Restrict it to the `main` branch.
-   - Secret `RECORD_DB_PASSWORD`: the plain password.
-   - Variable `RECORD_DB_HOST`: the session pooler host (`aws-0-<region>.pooler.supabase.com`). GitHub's runners have
-     no IPv6, and the direct `db.<ref>.supabase.co` host is IPv6 only.
-   - Variable `RECORD_DB_USER`: `ev_record_anchor.<project ref>` (the pooler's form).
-   - Variable `RECORD_DB_PORT`: `5432` (session mode). Variable `RECORD_DB_NAME`: `postgres`.
-   - Variable `RECORD_DB_CA_PEM`: the Supabase CA certificate (Database settings → SSL configuration → download), so
+In this order:
+
+1. **Create** `venkatsurepa/handycapperz-record` as a public repository.
+2. **Environment** `record-anchor` (Settings → Environments). Restrict it to the `main` branch. Add:
+   - Variable `RECORD_DB_HOST`: copy it from the Supabase dashboard, Connect → Session pooler
+     (`aws-0-<region>.pooler.supabase.com`). GitHub's runners have no IPv6, and the direct `db.<ref>.supabase.co` host
+     is IPv6 only.
+   - Variable `RECORD_DB_USER`: `ev_record_anchor.vxokbehskimkrmbocghf`. Through the pooler the user name must carry the
+     project ID after a dot; plain `ev_record_anchor` fails to log in.
+   - Variable `RECORD_DB_CA_PEM`: the Supabase CA certificate (Database settings → SSL Configuration → download), so
      the connection is `verify-full`.
-   The job fails closed if any of these is missing.
-3. **Settings → Actions → General:** Workflow permissions "Read repository contents" (the job asks for
+   - `RECORD_DB_PORT` (default `5432`, session mode) and `RECORD_DB_NAME` (default `postgres`) only if the defaults
+     do not fit.
+3. **The password.** Never type the password itself into the SQL editor: the dashboard keeps query history. On your own
+   computer run `python scripts/make_verifier.py`. It prints a random password and the matching SCRAM-SHA-256
+   verifier, which is the only thing that goes into Supabase.
+   - Paste the `PASSWORD:` value (without the label) into the environment secret `RECORD_DB_PASSWORD`.
+   - Paste the `ALTER ROLE ev_record_anchor WITH LOGIN PASSWORD 'SCRAM-SHA-256$...';` line into the Supabase SQL
+     editor and run it.
+   - Close the window. Do not paste either line into a chat, an issue or git.
+   The job fails closed if the secret or any required variable is missing.
+4. **Settings → Actions → General:** Workflow permissions "Read repository contents" (the job asks for
    `contents: write` itself). Do not allow Actions to approve pull requests.
-4. **Branch protection on `main`:** only the owner and GitHub Actions may push; no force push, no deletion.
-5. **First run:** Actions → anchor → Run workflow. Then check that the day appears in `index.json` and on the page.
+5. **Branch protection on `main`:** only the owner and GitHub Actions may push; no force push, no deletion.
+6. **First run:** Actions → anchor → Run workflow. Then check that the day appears in `index.json` and on the page.
