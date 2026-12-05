@@ -110,5 +110,6 @@ In this order:
    The job fails closed if the secret or any required variable is missing.
 4. **Settings → Actions → General:** Workflow permissions "Read repository contents" (the job asks for
    `contents: write` itself). Do not allow Actions to approve pull requests.
-5. **Branch protection on `main`:** only the owner and GitHub Actions may push; no force push, no deletion.
-6. **First run:** Actions → anchor → Run workflow. Then check that the day appears in `index.json` and on the page.
+5. **First run:** Actions → anchor → Run workflow. Then check that the run pushed the documents and marked them
+   published, and that the day appears in `index.json` and on the page. Leave `main` unprotected until then.
+6. **Then protect `main`:** only the owner and GitHub Actions may push; no force push, no deletion.
