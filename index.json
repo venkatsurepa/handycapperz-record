@@ -181,7 +181,8 @@
    "stamped_at": "2026-12-06T03:31:18Z"
   },
   {
-   "block_height": null,
+   "block_height": 978976,
+   "confirmed_at": "2026-12-06T07:28:37Z",
    "document_sha256": "64bf6eb2ecb94cee7ede8c1b80788564858181b48646fd04aa5e13ac7e90bd8f",
    "files": {
     "document": "hours/2026/12/06/03/document.json",
@@ -190,7 +191,7 @@
     "sha256": "hours/2026/12/06/03/document.json.sha256"
    },
    "hour": "2026-12-06T03:00:00Z",
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "stamped_at": "2026-12-06T04:29:41Z"
   },
   {
