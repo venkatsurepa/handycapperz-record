@@ -94,6 +94,24 @@
    "picks": 15,
    "published_picks": 0,
    "stamped_at": "2026-12-09T00:46:11Z"
+  },
+  {
+   "block_height": null,
+   "config_changes": 2,
+   "day": "2026-12-09",
+   "document_sha256": "a300d76e53f57a027ed67a0e80a4b48fc51e716d1ccf577f2cc23ba4b48aca0f",
+   "events": 2,
+   "files": {
+    "document": "days/2026/12/09/document.json",
+    "ots": "days/2026/12/09/document.json.ots",
+    "pending_ots": "days/2026/12/09/document.json.pending.ots",
+    "proofs": "days/2026/12/09/proofs.json",
+    "sha256": "days/2026/12/09/document.json.sha256"
+   },
+   "ots_status": "pending",
+   "picks": 14,
+   "published_picks": 0,
+   "stamped_at": "2026-12-10T00:53:37Z"
   }
  ],
  "hours": [
