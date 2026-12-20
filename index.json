@@ -286,8 +286,9 @@
    "stamped_at": "2026-12-19T00:40:41Z"
   },
   {
-   "block_height": null,
+   "block_height": 980863,
    "config_changes": 1,
+   "confirmed_at": "2026-12-20T03:28:43Z",
    "day": "2026-12-19",
    "document_sha256": "a03509c1fd3e32bed2ddab1dbf62255a18070ce68e567e96497f1eb822743a05",
    "events": 1,
@@ -298,7 +299,7 @@
     "proofs": "days/2026/12/19/proofs.json",
     "sha256": "days/2026/12/19/document.json.sha256"
    },
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "picks": 34,
    "published_picks": 0,
    "stamped_at": "2026-12-20T00:41:37Z"
@@ -2574,7 +2575,8 @@
    "stamped_at": "2026-12-19T23:27:45Z"
   },
   {
-   "block_height": null,
+   "block_height": 980863,
+   "confirmed_at": "2026-12-20T03:28:47Z",
    "document_sha256": "90108d2d9afed967d745e44a3c888abc9ecae652190e180b79e529f0f5c6beb0",
    "files": {
     "document": "hours/2026/12/19/23/document.json",
@@ -2583,11 +2585,12 @@
     "sha256": "hours/2026/12/19/23/document.json.sha256"
    },
    "hour": "2026-12-19T23:00:00Z",
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "stamped_at": "2026-12-20T00:41:39Z"
   },
   {
-   "block_height": null,
+   "block_height": 980863,
+   "confirmed_at": "2026-12-20T03:28:49Z",
    "document_sha256": "e1d6e225382214754be7148e982b35ff6899c2007476c62a5cf4fdff188424d0",
    "files": {
     "document": "hours/2026/12/20/00/document.json",
@@ -2596,11 +2599,12 @@
     "sha256": "hours/2026/12/20/00/document.json.sha256"
    },
    "hour": "2026-12-20T00:00:00Z",
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "stamped_at": "2026-12-20T01:27:45Z"
   },
   {
-   "block_height": null,
+   "block_height": 980866,
+   "confirmed_at": "2026-12-20T03:28:53Z",
    "document_sha256": "82802127100019e9798c680b53173df6763b81cf6f650f514ba8de529d28a613",
    "files": {
     "document": "hours/2026/12/20/01/document.json",
@@ -2609,7 +2613,7 @@
     "sha256": "hours/2026/12/20/01/document.json.sha256"
    },
    "hour": "2026-12-20T01:00:00Z",
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "stamped_at": "2026-12-20T02:29:07Z"
   },
   {
