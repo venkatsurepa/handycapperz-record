@@ -1,0 +1,686 @@
+[
+ {
+  "seq": 41,
+  "kind": "config_event",
+  "path": [
+   "605fc1ea1d603bbab07cd2355c840826fd874c298fb928538d7cf1766d431fe5",
+   "96351a5239861a590875f49ab16ad3d0b27c8a2a8034687eb7a067532ab66031"
+  ],
+  "salt": "eda23f4fe5ee476c828750d3a8aff1d9",
+  "chain": "config",
+  "stamp": {
+   "id": 20,
+   "seq": 43,
+   "row_hash": "b5efd104bc801f1624106120be63274b3d2393260b1438ad9f4db435991f9804"
+  },
+  "pick_id": null,
+  "event_id": 52,
+  "row_hash": "f242aea53d6d4a4f8340f1351e1230f7579462ae05aee2933d60e09b9cf3afa3",
+  "prev_hash": "9bbdf94d82b9211eb8b1616125da52ac53441541a695fd2f8343a2f2c712909e",
+  "entry_hash": "f87203e31699dd754959cb20add8f5cbe65082e854559d67763508eda82c13ad",
+  "hashed_text": "{\"v\": 1, \"kind\": \"config_event\", \"event_id\": 52, \"caught_up\": false, \"created_at\": \"2026-12-23T10:04:33.713943Z\"}\n{\"v\": 1, \"at\": \"2026-12-23T10:04:33.351102Z\", \"action\": \"config_change\", \"reason\": \"ev_pick gate checkpoint 2026-12-23\", \"details\": {\"rule\": \"n_clv >= 100 AND mean CLV > 0 AND t >= 2, per sport x market x pick kind, bands pooled\", \"cells\": 25, \"changed\": 0, \"control\": \"ev_pick_publication_cells\", \"passing\": 1, \"results\": [{\"n_clv\": 340, \"picks\": 355, \"sport\": \"CBB\", \"t_clv\": 7.6080, \"enabled\": true, \"mean_clv\": 0.028039, \"games_clv\": 340, \"gate_pass\": true, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": true}, {\"n_clv\": 20, \"picks\": 45, \"sport\": \"CBB\", \"t_clv\": 1.9022, \"enabled\": false, \"mean_clv\": 0.011437, \"games_clv\": 20, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CBB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 3, \"picks\": 15, \"sport\": \"CBB\", \"t_clv\": 3.0425, \"enabled\": false, \"mean_clv\": 0.017903, \"games_clv\": 3, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CBB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 10, \"picks\": 10, \"sport\": \"CFB\", \"t_clv\": 0.7217, \"enabled\": false, \"mean_clv\": 0.012536, \"games_clv\": 10, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CFB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CFB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CFB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CFB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 20, \"picks\": 20, \"sport\": \"NBA\", \"t_clv\": 0.4085, \"enabled\": false, \"mean_clv\": 0.009387, \"games_clv\": 20, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 2, \"sport\": \"NBA\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NBA\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 2, \"sport\": \"NBA\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NBA\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 14, \"picks\": 14, \"sport\": \"NFL\", \"t_clv\": 1.3411, \"enabled\": false, \"mean_clv\": 0.020902, \"games_clv\": 14, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NFL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NFL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 3, \"sport\": \"NFL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NFL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 1, \"picks\": 1, \"sport\": \"NHL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": 0.033879, \"games_clv\": 1, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": false}, {\"n_clv\": 1, \"picks\": 1, \"sport\": \"NHL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": 0.039065, \"games_clv\": 1, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NHL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 7, \"picks\": 8, \"sport\": \"NHL\", \"t_clv\": 6.0106, \"enabled\": false, \"mean_clv\": 0.024611, \"games_clv\": 7, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NHL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}], \"evaluated_at\": \"2026-12-23T10:04:33.351102+00:00\", \"checkpoint_on\": \"2026-12-23\"}, \"event_id\": 52}"
+ },
+ {
+  "seq": 42,
+  "kind": "config_event",
+  "path": [
+   "96351a5239861a590875f49ab16ad3d0b27c8a2a8034687eb7a067532ab66031"
+  ],
+  "salt": "12eeb459510a4944b9142b13021a65fb",
+  "chain": "config",
+  "stamp": {
+   "id": 20,
+   "seq": 43,
+   "row_hash": "b5efd104bc801f1624106120be63274b3d2393260b1438ad9f4db435991f9804"
+  },
+  "pick_id": null,
+  "event_id": 54,
+  "row_hash": "7047e39e19a6b44401a5cc986236b01a8e68df552833db4f6acdb2c73e2e8daa",
+  "prev_hash": "f242aea53d6d4a4f8340f1351e1230f7579462ae05aee2933d60e09b9cf3afa3",
+  "entry_hash": "605fc1ea1d603bbab07cd2355c840826fd874c298fb928538d7cf1766d431fe5",
+  "hashed_text": "{\"v\": 1, \"kind\": \"config_event\", \"event_id\": 54, \"caught_up\": false, \"created_at\": \"2026-12-23T22:04:28.281086Z\"}\n{\"v\": 1, \"at\": \"2026-12-23T22:04:28.245165Z\", \"action\": \"config_change\", \"reason\": \"additive (Shin) publication floor installed, off (edge_floor_shin NULL)\", \"details\": {\"after\": {\"state\": \"installed, off\", \"edge_floor_shin\": null}, \"before\": {\"edge_floor_shin\": null}, \"change\": \"apply\", \"control\": \"ev_pick_publication_control.edge_floor_shin, fn_ev_pick_candidates, fn_ev_pick_ledger_capture\", \"migration\": \"20261223120000\"}, \"event_id\": 54}"
+ },
+ {
+  "seq": 43,
+  "kind": "config_event",
+  "path": [],
+  "salt": "00fd3f6b61234830a72f23558dc6fec3",
+  "chain": "config",
+  "stamp": {
+   "id": 20,
+   "seq": 43,
+   "row_hash": "b5efd104bc801f1624106120be63274b3d2393260b1438ad9f4db435991f9804"
+  },
+  "pick_id": null,
+  "event_id": 55,
+  "row_hash": "b5efd104bc801f1624106120be63274b3d2393260b1438ad9f4db435991f9804",
+  "prev_hash": "7047e39e19a6b44401a5cc986236b01a8e68df552833db4f6acdb2c73e2e8daa",
+  "entry_hash": "96351a5239861a590875f49ab16ad3d0b27c8a2a8034687eb7a067532ab66031",
+  "hashed_text": "{\"v\": 1, \"kind\": \"config_event\", \"event_id\": 55, \"caught_up\": false, \"created_at\": \"2026-12-23T22:04:50.010474Z\"}\n{\"v\": 1, \"at\": \"2026-12-23T22:04:50.002135Z\", \"action\": \"config_change\", \"reason\": \"additive (Shin) publication floor 2%: Venkat, 2026-12-23, answering DB-Claude's \\\"The stricter test: say 'switch on the Shin floor at 2%' once #467 is in. I recommend it.\\\": \\\"yes\\\"\", \"details\": {\"after\": {\"note\": \"additive (Shin) publication floor 2%: Venkat, 2026-12-23, answering DB-Claude's \\\"The stricter test: say 'switch on the Shin floor at 2%' once #467 is in. I recommend it.\\\": \\\"yes\\\"\", \"edge_floor\": 0.02, \"updated_at\": \"2026-12-23T22:04:50.002135+00:00\", \"updated_by\": \"DB-Claude\", \"picks_enabled\": true, \"edge_floor_shin\": 0.02, \"edge_floor_since\": \"2026-11-24T03:44:55.76567+00:00\"}, \"before\": {\"note\": \"master switch on with the CBB h2h cell (owner 2026-12-21: \\\"switch on CBB moneyline\\\"); every other cell stays off\", \"edge_floor\": 0.02, \"updated_at\": \"2026-12-21T19:58:39.204377+00:00\", \"updated_by\": \"Venkat via DB-Claude 2026-12-21\", \"picks_enabled\": true, \"edge_floor_shin\": null, \"edge_floor_since\": \"2026-11-24T03:44:55.76567+00:00\"}, \"control\": \"ev_pick_publication_control\", \"updated_by\": \"DB-Claude\"}, \"event_id\": 55}"
+ },
+ {
+  "seq": 981,
+  "kind": "result",
+  "path": [
+   "2c6bc48295668f1aa86da6301fa6ff160f6916efa33097d04997eaff61e3d7b4",
+   "053e13ac5ac16efd0927eefefbcffbba842c0cc4e7b385acfbb96dfd0bda5f09",
+   "2fad464739e2b9d61ac3a4236cbf76509d393340121a5cb6f222d2ce95930b7d",
+   "bd8cdf7e77a7aa79dd269994789459b2e9cdf461d8aca6fa465832fd6516a36b",
+   "9da4289e39a5592fb73c279cdc48b74ecf62e60e79aeff351391b74c07d1bfea",
+   "f1c17ee83d44d740be9985b7ce9b0070c782c94c99896db702076d1a5dcbb435",
+   "f34e2ed1a9afadc95202bac6fe8b6a44b86486da41ed0628563c9673939bfe81",
+   "722361bac2f38925fe208d253c87966bf5312ef003a0be2bbdcd38cdaec35820",
+   "ae78d50f9fe0d354cc952af269092b10dd101b03bc29709e346a78a41c3354a9",
+   "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "501aa4035f1b400ea704768859a07a13",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "f5e9d8bd-bc4b-45f8-9b15-d0dfacecaef3",
+  "event_id": null,
+  "row_hash": "94d2fa0407c75355abf59783c530df9898f684d7ec3229d4e0b4bd14cadc2b25",
+  "prev_hash": "7a5778cf301d06f72e2f4f393a6a13731f95bfa4a96ece61c8fd707b67496f24",
+  "entry_hash": "a3f6dc9ddd1f1d9aa66f674deb86f6c11535aba81f90576148cc1667c2e27e5d",
+  "hashed_text": "{\"v\": 1, \"ref\": \"2\", \"kind\": \"result\", \"pick_id\": \"f5e9d8bd-bc4b-45f8-9b15-d0dfacecaef3\", \"caught_up\": false, \"created_at\": \"2026-12-23T01:01:45.118468Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"home\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 285, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"ballybet\", \"graded_at\": \"2026-12-23T01:01:45.004748+00:00\", \"pick_kind\": \"original\", \"result_id\": 2, \"away_score\": 67, \"home_score\": 71, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"8554a16c-4760-4991-8bb8-4a2a0ec58fa8\", \"supersedes_pick_id\": null}, \"pick_id\": \"f5e9d8bd-bc4b-45f8-9b15-d0dfacecaef3\", \"graded_at\": \"2026-12-23T01:01:45.004748Z\", \"result_id\": 2, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 982,
+  "kind": "result",
+  "path": [
+   "053e13ac5ac16efd0927eefefbcffbba842c0cc4e7b385acfbb96dfd0bda5f09",
+   "2fad464739e2b9d61ac3a4236cbf76509d393340121a5cb6f222d2ce95930b7d",
+   "bd8cdf7e77a7aa79dd269994789459b2e9cdf461d8aca6fa465832fd6516a36b",
+   "9da4289e39a5592fb73c279cdc48b74ecf62e60e79aeff351391b74c07d1bfea",
+   "f1c17ee83d44d740be9985b7ce9b0070c782c94c99896db702076d1a5dcbb435",
+   "f34e2ed1a9afadc95202bac6fe8b6a44b86486da41ed0628563c9673939bfe81",
+   "722361bac2f38925fe208d253c87966bf5312ef003a0be2bbdcd38cdaec35820",
+   "ae78d50f9fe0d354cc952af269092b10dd101b03bc29709e346a78a41c3354a9",
+   "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "2273875af8a1452493bc05bb645e2a4e",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "2f586064-09f7-428c-82d0-2fe65e44ee33",
+  "event_id": null,
+  "row_hash": "85852220944008159b492b0b6e2edd152c175eff0026bcc3cb756a602994dfa0",
+  "prev_hash": "94d2fa0407c75355abf59783c530df9898f684d7ec3229d4e0b4bd14cadc2b25",
+  "entry_hash": "2c6bc48295668f1aa86da6301fa6ff160f6916efa33097d04997eaff61e3d7b4",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"2f586064-09f7-428c-82d0-2fe65e44ee33\", \"caught_up\": false, \"created_at\": \"2026-12-23T01:11:55.069320Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 205, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"ballybet\", \"graded_at\": \"2026-12-23T01:11:54.99047+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 57, \"home_score\": 73, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"3d5d5740-1f0e-4586-b305-380241040aca\", \"supersedes_pick_id\": null}, \"pick_id\": \"2f586064-09f7-428c-82d0-2fe65e44ee33\", \"graded_at\": \"2026-12-23T01:11:54.990470Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 983,
+  "kind": "result",
+  "path": [
+   "2fad464739e2b9d61ac3a4236cbf76509d393340121a5cb6f222d2ce95930b7d",
+   "bd8cdf7e77a7aa79dd269994789459b2e9cdf461d8aca6fa465832fd6516a36b",
+   "9da4289e39a5592fb73c279cdc48b74ecf62e60e79aeff351391b74c07d1bfea",
+   "f1c17ee83d44d740be9985b7ce9b0070c782c94c99896db702076d1a5dcbb435",
+   "f34e2ed1a9afadc95202bac6fe8b6a44b86486da41ed0628563c9673939bfe81",
+   "722361bac2f38925fe208d253c87966bf5312ef003a0be2bbdcd38cdaec35820",
+   "ae78d50f9fe0d354cc952af269092b10dd101b03bc29709e346a78a41c3354a9",
+   "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "e0f9176c457344cf90d5669d6278b80d",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "eb3ec9b7-49ca-4962-ba93-c5a97a4b230e",
+  "event_id": null,
+  "row_hash": "f4f663f0aa3669fd39c8da269fcf42d76115d84642b9e3f70a3f5bb7f0b57dfd",
+  "prev_hash": "85852220944008159b492b0b6e2edd152c175eff0026bcc3cb756a602994dfa0",
+  "entry_hash": "053e13ac5ac16efd0927eefefbcffbba842c0cc4e7b385acfbb96dfd0bda5f09",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"eb3ec9b7-49ca-4962-ba93-c5a97a4b230e\", \"caught_up\": false, \"created_at\": \"2026-12-23T01:11:55.093179Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"home\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": -105, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"betmgm\", \"graded_at\": \"2026-12-23T01:11:54.99047+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 84, \"home_score\": 72, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"cd6264c0-bce2-44b8-857a-cc41256cba7a\", \"supersedes_pick_id\": null}, \"pick_id\": \"eb3ec9b7-49ca-4962-ba93-c5a97a4b230e\", \"graded_at\": \"2026-12-23T01:11:54.990470Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 984,
+  "kind": "result",
+  "path": [
+   "bd8cdf7e77a7aa79dd269994789459b2e9cdf461d8aca6fa465832fd6516a36b",
+   "9da4289e39a5592fb73c279cdc48b74ecf62e60e79aeff351391b74c07d1bfea",
+   "f1c17ee83d44d740be9985b7ce9b0070c782c94c99896db702076d1a5dcbb435",
+   "f34e2ed1a9afadc95202bac6fe8b6a44b86486da41ed0628563c9673939bfe81",
+   "722361bac2f38925fe208d253c87966bf5312ef003a0be2bbdcd38cdaec35820",
+   "ae78d50f9fe0d354cc952af269092b10dd101b03bc29709e346a78a41c3354a9",
+   "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "7ab0da643496469fa1e9eae8875fb6e4",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "ea709f51-5cb6-4df2-aaaf-77125774dfdf",
+  "event_id": null,
+  "row_hash": "0140010077144daf71fbea83b22efd490c66d88a5fda7776ef19ba9450367cb0",
+  "prev_hash": "f4f663f0aa3669fd39c8da269fcf42d76115d84642b9e3f70a3f5bb7f0b57dfd",
+  "entry_hash": "2fad464739e2b9d61ac3a4236cbf76509d393340121a5cb6f222d2ce95930b7d",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"ea709f51-5cb6-4df2-aaaf-77125774dfdf\", \"caught_up\": false, \"created_at\": \"2026-12-23T01:21:45.954785Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 300, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"hardrockbet\", \"graded_at\": \"2026-12-23T01:21:45.914514+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 73, \"home_score\": 77, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"0ce4cb9d-d632-49b9-95da-1a4d96f1086b\", \"supersedes_pick_id\": null}, \"pick_id\": \"ea709f51-5cb6-4df2-aaaf-77125774dfdf\", \"graded_at\": \"2026-12-23T01:21:45.914514Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 985,
+  "kind": "result",
+  "path": [
+   "9da4289e39a5592fb73c279cdc48b74ecf62e60e79aeff351391b74c07d1bfea",
+   "f1c17ee83d44d740be9985b7ce9b0070c782c94c99896db702076d1a5dcbb435",
+   "f34e2ed1a9afadc95202bac6fe8b6a44b86486da41ed0628563c9673939bfe81",
+   "722361bac2f38925fe208d253c87966bf5312ef003a0be2bbdcd38cdaec35820",
+   "ae78d50f9fe0d354cc952af269092b10dd101b03bc29709e346a78a41c3354a9",
+   "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "2935f3fa62c44a9983f1b6388b4c7773",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "46d75605-c8f1-46da-a7ed-ff5ae34f1df4",
+  "event_id": null,
+  "row_hash": "f0aa6da75d00c8e7815a3605781838cfc7cb4fcc6e6d80a5daaa2c89662c54a7",
+  "prev_hash": "0140010077144daf71fbea83b22efd490c66d88a5fda7776ef19ba9450367cb0",
+  "entry_hash": "bd8cdf7e77a7aa79dd269994789459b2e9cdf461d8aca6fa465832fd6516a36b",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"46d75605-c8f1-46da-a7ed-ff5ae34f1df4\", \"caught_up\": false, \"created_at\": \"2026-12-23T01:26:55.826765Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 265, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"ballybet\", \"graded_at\": \"2026-12-23T01:26:55.781113+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 59, \"home_score\": 67, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"3a1be26a-012e-489d-b4db-fbad290f5a56\", \"supersedes_pick_id\": null}, \"pick_id\": \"46d75605-c8f1-46da-a7ed-ff5ae34f1df4\", \"graded_at\": \"2026-12-23T01:26:55.781113Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 987,
+  "kind": "result",
+  "path": [
+   "f34e2ed1a9afadc95202bac6fe8b6a44b86486da41ed0628563c9673939bfe81",
+   "722361bac2f38925fe208d253c87966bf5312ef003a0be2bbdcd38cdaec35820",
+   "ae78d50f9fe0d354cc952af269092b10dd101b03bc29709e346a78a41c3354a9",
+   "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "a41f49cb67114c38ad81ea1611ee50ab",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "67cd7072-390a-46ee-9a4f-35db30bdd5aa",
+  "event_id": null,
+  "row_hash": "23e10b6210a3a7b636dfc55295217995e394a8480e60cb68e14d92be81d33951",
+  "prev_hash": "13514e6202b4968fd24a3dd8eee9bbb15094b817c7fd222aa45a5e3c5d007a11",
+  "entry_hash": "f1c17ee83d44d740be9985b7ce9b0070c782c94c99896db702076d1a5dcbb435",
+  "hashed_text": "{\"v\": 1, \"ref\": \"2\", \"kind\": \"result\", \"pick_id\": \"67cd7072-390a-46ee-9a4f-35db30bdd5aa\", \"caught_up\": false, \"created_at\": \"2026-12-23T02:01:57.754133Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 150, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"hardrockbet\", \"graded_at\": \"2026-12-23T02:01:57.634233+00:00\", \"pick_kind\": \"original\", \"result_id\": 2, \"away_score\": 78, \"home_score\": 74, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"658c3e41-98f0-481f-96fc-ccb47ccd1364\", \"supersedes_pick_id\": null}, \"pick_id\": \"67cd7072-390a-46ee-9a4f-35db30bdd5aa\", \"graded_at\": \"2026-12-23T02:01:57.634233Z\", \"result_id\": 2, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 988,
+  "kind": "result",
+  "path": [
+   "722361bac2f38925fe208d253c87966bf5312ef003a0be2bbdcd38cdaec35820",
+   "ae78d50f9fe0d354cc952af269092b10dd101b03bc29709e346a78a41c3354a9",
+   "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "c55cee3042274d34aec371b28a6059dd",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "b486c7ab-3040-4c11-ae76-a7e702f1eef1",
+  "event_id": null,
+  "row_hash": "ae3da48d3dbd96451d10866b438624b38dc0d76fb243ff61ae76a6ab98dbb1f3",
+  "prev_hash": "23e10b6210a3a7b636dfc55295217995e394a8480e60cb68e14d92be81d33951",
+  "entry_hash": "f34e2ed1a9afadc95202bac6fe8b6a44b86486da41ed0628563c9673939bfe81",
+  "hashed_text": "{\"v\": 1, \"ref\": \"2\", \"kind\": \"result\", \"pick_id\": \"b486c7ab-3040-4c11-ae76-a7e702f1eef1\", \"caught_up\": false, \"created_at\": \"2026-12-23T02:01:57.798440Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"home\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 250, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"ballybet\", \"graded_at\": \"2026-12-23T02:01:57.634233+00:00\", \"pick_kind\": \"original\", \"result_id\": 2, \"away_score\": 56, \"home_score\": 68, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"939f49f6-77e4-446e-8b83-158e501bf581\", \"supersedes_pick_id\": null}, \"pick_id\": \"b486c7ab-3040-4c11-ae76-a7e702f1eef1\", \"graded_at\": \"2026-12-23T02:01:57.634233Z\", \"result_id\": 2, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 989,
+  "kind": "result",
+  "path": [
+   "ae78d50f9fe0d354cc952af269092b10dd101b03bc29709e346a78a41c3354a9",
+   "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "1f42996ada174e398f47aeb509cd4e38",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "eac2481a-3f6c-4166-b816-fe1217ed22b9",
+  "event_id": null,
+  "row_hash": "db963125636a1992cc4c58d4908856db792d35094cc93631d498722ba3cf961d",
+  "prev_hash": "ae3da48d3dbd96451d10866b438624b38dc0d76fb243ff61ae76a6ab98dbb1f3",
+  "entry_hash": "722361bac2f38925fe208d253c87966bf5312ef003a0be2bbdcd38cdaec35820",
+  "hashed_text": "{\"v\": 1, \"ref\": \"2\", \"kind\": \"result\", \"pick_id\": \"eac2481a-3f6c-4166-b816-fe1217ed22b9\", \"caught_up\": false, \"created_at\": \"2026-12-23T02:04:53.115982Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 100, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"hardrockbet\", \"graded_at\": \"2026-12-23T02:04:53.066181+00:00\", \"pick_kind\": \"original\", \"result_id\": 2, \"away_score\": 78, \"home_score\": 67, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"2a060ec2-4943-4fd3-a7e4-26ab247022cc\", \"supersedes_pick_id\": null}, \"pick_id\": \"eac2481a-3f6c-4166-b816-fe1217ed22b9\", \"graded_at\": \"2026-12-23T02:04:53.066181Z\", \"result_id\": 2, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 991,
+  "kind": "result",
+  "path": [
+   "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "f5f3992b75234aa2b24c83f12b9fcc7b",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "1d33fb67-029c-41b0-8824-e537b771c678",
+  "event_id": null,
+  "row_hash": "c7a0a78fc94a5fbf9216ccf4dcf1843cd188b961490ac8d8879f902680b394d6",
+  "prev_hash": "86455a19a8c893ed3a27325db9d8ee491eca6f37a3ec67d170faaec02c01f918",
+  "entry_hash": "d6204e502a4d66aa5f909781e61d6965b6f9d6f000caf9db495611f41f584d35",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"1d33fb67-029c-41b0-8824-e537b771c678\", \"caught_up\": false, \"created_at\": \"2026-12-23T02:19:46.539408Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"home\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 105, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"betmgm\", \"graded_at\": \"2026-12-23T02:19:46.404748+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 66, \"home_score\": 55, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"a9daba56-fa9f-4900-8749-968bc714e126\", \"supersedes_pick_id\": null}, \"pick_id\": \"1d33fb67-029c-41b0-8824-e537b771c678\", \"graded_at\": \"2026-12-23T02:19:46.404748Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 992,
+  "kind": "pick",
+  "path": [
+   "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "3176de8926e947878bfbdc6230680580",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "48a2c461-3618-43a1-93c8-93a271bbd886",
+  "event_id": null,
+  "row_hash": "6d557ffdfe1b2a694dfa9105a3708234ae9be240bb075178f4545ac0a583bdc0",
+  "prev_hash": "c7a0a78fc94a5fbf9216ccf4dcf1843cd188b961490ac8d8879f902680b394d6",
+  "entry_hash": "30bc9bfbd01f6428a86b3a49cd2cf0d5435eaf0b4be86f9bb2ee6dc21b7f7c30",
+  "hashed_text": "{\"v\": 1, \"ref\": null, \"kind\": \"pick\", \"pick_id\": \"48a2c461-3618-43a1-93c8-93a271bbd886\", \"caught_up\": false, \"created_at\": \"2026-12-23T02:19:47.029244Z\"}\n{\"v\": 1, \"edge\": \"0.044102\", \"kind\": \"pick\", \"line\": null, \"side\": \"home\", \"price\": 117, \"sport\": \"CBB\", \"game_id\": \"426dc3c3-9e46-474c-88ef-84d12aa8f7a5\", \"kickoff\": \"2026-12-23T03:00:00.000000Z\", \"pick_id\": \"48a2c461-3618-43a1-93c8-93a271bbd886\", \"book_key\": \"betparx\", \"pick_kind\": \"original\", \"detected_at\": \"2026-12-23T02:19:46.949856Z\", \"market_type\": \"h2h\", \"price_as_of\": \"2026-12-23T02:19:45.077000Z\", \"good_down_to\": 112, \"published_at\": \"2026-12-23T02:19:46.949856Z\", \"edge_threshold\": \"0.02\", \"canonical_game_id\": \"426dc3c3-9e46-474c-88ef-84d12aa8f7a5\", \"pinnacle_fair_prob\": \"0.48115299334811529934\", \"supersedes_pick_id\": null}"
+ },
+ {
+  "seq": 993,
+  "kind": "result",
+  "path": [
+   "77a7f140bf250a87b85860eb7194d5e6078d99fad328a9729f414342ea9eb404",
+   "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "c3612ba4f360402bb6d01b3e0091c9ab",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "c9f3b698-9405-4965-9bd9-d0b081df8c75",
+  "event_id": null,
+  "row_hash": "b491e8934beee60b79effb1b7a1be0964dc0c7cbc37c6da636b29ec4650be392",
+  "prev_hash": "6d557ffdfe1b2a694dfa9105a3708234ae9be240bb075178f4545ac0a583bdc0",
+  "entry_hash": "30e93719b2821bfb910b2b081db4a8e231649c65ad8853084e6ad8103e110122",
+  "hashed_text": "{\"v\": 1, \"ref\": \"2\", \"kind\": \"result\", \"pick_id\": \"c9f3b698-9405-4965-9bd9-d0b081df8c75\", \"caught_up\": false, \"created_at\": \"2026-12-23T02:24:40.309171Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"home\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 110, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"ballybet\", \"graded_at\": \"2026-12-23T02:24:40.200391+00:00\", \"pick_kind\": \"original\", \"result_id\": 2, \"away_score\": 73, \"home_score\": 77, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"3ca9b70c-99bd-4752-89e2-7cdfbe160aac\", \"supersedes_pick_id\": null}, \"pick_id\": \"c9f3b698-9405-4965-9bd9-d0b081df8c75\", \"graded_at\": \"2026-12-23T02:24:40.200391Z\", \"result_id\": 2, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 995,
+  "kind": "result",
+  "path": [
+   "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "bd13327bf8ce4feeba8819339a410d12",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "924e7193-2fc3-4f7b-9322-77255d115a7e",
+  "event_id": null,
+  "row_hash": "99954e2bd97539ba4690bd9baf067234b2d93502876b36d0505398d6d70d74c1",
+  "prev_hash": "199f29bb209a558c20bbbfd24a37526ce6d576c8de518e89955bf14704995513",
+  "entry_hash": "f3a5c9c522c84e339f41897617be1f07eb00561dfa861e3b1c63462c2eba3474",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"924e7193-2fc3-4f7b-9322-77255d115a7e\", \"caught_up\": false, \"created_at\": \"2026-12-23T03:34:46.174912Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 150, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"ballybet\", \"graded_at\": \"2026-12-23T03:34:46.083038+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 51, \"home_score\": 73, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"32a6bde9-b65c-49a2-98c0-e2e349d9c544\", \"supersedes_pick_id\": null}, \"pick_id\": \"924e7193-2fc3-4f7b-9322-77255d115a7e\", \"graded_at\": \"2026-12-23T03:34:46.083038Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 996,
+  "kind": "result",
+  "path": [
+   "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "121e1482827340398cdf5910ac40ad04",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "947aed62-0352-4f5b-92ad-35d947953bb5",
+  "event_id": null,
+  "row_hash": "8d3dda15a18bd385579196357853d89d5dd4762b83b70577fd670a47ba3380b9",
+  "prev_hash": "99954e2bd97539ba4690bd9baf067234b2d93502876b36d0505398d6d70d74c1",
+  "entry_hash": "65623712e92367bb0473570582045a5fbd9ba81a0403fca64631a16c04bcbd3b",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"947aed62-0352-4f5b-92ad-35d947953bb5\", \"caught_up\": false, \"created_at\": \"2026-12-23T04:04:38.604172Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 156, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"draftkings\", \"graded_at\": \"2026-12-23T04:04:38.480484+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 65, \"home_score\": 71, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"bda815b0-ac7c-4429-b9b0-756cb1870938\", \"supersedes_pick_id\": null}, \"pick_id\": \"947aed62-0352-4f5b-92ad-35d947953bb5\", \"graded_at\": \"2026-12-23T04:04:38.480484Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 997,
+  "kind": "result",
+  "path": [
+   "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "0ab8c78fdbb74b238a05ede19634e27c",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "48a2c461-3618-43a1-93c8-93a271bbd886",
+  "event_id": null,
+  "row_hash": "ba6d5ccb3dc55cc2b08c66c5b2b02d2d62dc6f96dde9ada0ce0379c7bb123833",
+  "prev_hash": "8d3dda15a18bd385579196357853d89d5dd4762b83b70577fd670a47ba3380b9",
+  "entry_hash": "f36cb98e6f66ce92bd728f2bb11c0812acbdd3c66161a3ce9b64126c8093217d",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"48a2c461-3618-43a1-93c8-93a271bbd886\", \"caught_up\": false, \"created_at\": \"2026-12-23T05:04:40.662501Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"home\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 117, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"betparx\", \"graded_at\": \"2026-12-23T05:04:40.594155+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 83, \"home_score\": 75, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"426dc3c3-9e46-474c-88ef-84d12aa8f7a5\", \"supersedes_pick_id\": null}, \"pick_id\": \"48a2c461-3618-43a1-93c8-93a271bbd886\", \"graded_at\": \"2026-12-23T05:04:40.594155Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 998,
+  "kind": "result",
+  "path": [
+   "c2d328c9b35a95a61f377426b67ec4be27ec7b9063dad6903a109aa763954797",
+   "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "b1d22b5f02a44af0b468132cbd50b896",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "508fe41b-69d2-493a-b86c-36b8611eb234",
+  "event_id": null,
+  "row_hash": "1f83b538009db0449cddaede42c298f33f05353e68c753d0e7b41f7d7e6ddb78",
+  "prev_hash": "ba6d5ccb3dc55cc2b08c66c5b2b02d2d62dc6f96dde9ada0ce0379c7bb123833",
+  "entry_hash": "51cdd19036b36db52bb69914a6bc4136d54e5cdf317de6e3904dc28d5591796b",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"508fe41b-69d2-493a-b86c-36b8611eb234\", \"caught_up\": false, \"created_at\": \"2026-12-23T05:04:40.692036Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 250, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"hardrockbet\", \"graded_at\": \"2026-12-23T05:04:40.594155+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 74, \"home_score\": 90, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"c747897d-b239-4558-aa49-e0ad0dcaa076\", \"supersedes_pick_id\": null}, \"pick_id\": \"508fe41b-69d2-493a-b86c-36b8611eb234\", \"graded_at\": \"2026-12-23T05:04:40.594155Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 1000,
+  "kind": "pick",
+  "path": [
+   "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "7e43c9f5835844deb38a415f76967b76",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "29efe326-f30a-4a92-b838-55083b1025b5",
+  "event_id": null,
+  "row_hash": "07b7c701835658429602ac210871071aef8965415d66342967160ec390b3d7a6",
+  "prev_hash": "cc455f302a928c35f7ae6867c7d7a2a968e61d8d7709329273e0f20944e0571a",
+  "entry_hash": "cc312005405d21f9ae8c9bb0d26bc8519344e871c222699931f19322b2bf401c",
+  "hashed_text": "{\"v\": 1, \"ref\": null, \"kind\": \"pick\", \"pick_id\": \"29efe326-f30a-4a92-b838-55083b1025b5\", \"caught_up\": false, \"created_at\": \"2026-12-23T14:49:37.047519Z\"}\n{\"v\": 1, \"edge\": \"0.023825\", \"kind\": \"pick\", \"line\": null, \"side\": \"home\", \"price\": 240, \"sport\": \"CBB\", \"game_id\": \"f23f1112-1baa-47f0-ad19-68bdda4102c5\", \"kickoff\": \"2026-12-23T19:00:00.000000Z\", \"pick_id\": \"29efe326-f30a-4a92-b838-55083b1025b5\", \"book_key\": \"ballybet\", \"pick_kind\": \"original\", \"detected_at\": \"2026-12-23T14:49:36.925870Z\", \"market_type\": \"h2h\", \"price_as_of\": \"2026-12-23T12:44:26.874000Z\", \"good_down_to\": 239, \"published_at\": \"2026-12-23T14:49:36.925870Z\", \"edge_threshold\": \"0.02\", \"canonical_game_id\": \"f23f1112-1baa-47f0-ad19-68bdda4102c5\", \"pinnacle_fair_prob\": \"0.30112508272667107875\", \"supersedes_pick_id\": null}"
+ },
+ {
+  "seq": 1001,
+  "kind": "pick",
+  "path": [
+   "d61e7f20ac0d7aa5c8fffc317376607d0bc10ac6dcdea9243b5d9bf2636e258b",
+   "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "a94b489d2e184a39a00a032feee04409",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "f424783a-3cb6-4c57-b0f4-36af4370b1c8",
+  "event_id": null,
+  "row_hash": "e7fd82352aaeddcd535f1f8934cfb801d8591ca8a1a368756c9a0e7a52345647",
+  "prev_hash": "07b7c701835658429602ac210871071aef8965415d66342967160ec390b3d7a6",
+  "entry_hash": "47639aa985da64a8719d94c1b53fea9fee4b2e367e95ebfb39d29fc9427268d1",
+  "hashed_text": "{\"v\": 1, \"ref\": null, \"kind\": \"pick\", \"pick_id\": \"f424783a-3cb6-4c57-b0f4-36af4370b1c8\", \"caught_up\": false, \"created_at\": \"2026-12-23T15:44:34.393508Z\"}\n{\"v\": 1, \"edge\": \"0.023399\", \"kind\": \"pick\", \"line\": null, \"side\": \"away\", \"price\": -275, \"sport\": \"CBB\", \"game_id\": \"18caee0b-258e-497a-8552-001dc32692c1\", \"kickoff\": \"2026-12-24T01:00:00.000000Z\", \"pick_id\": \"f424783a-3cb6-4c57-b0f4-36af4370b1c8\", \"book_key\": \"hardrockbet\", \"pick_kind\": \"original\", \"detected_at\": \"2026-12-23T15:44:34.276664Z\", \"market_type\": \"h2h\", \"price_as_of\": \"2026-12-23T15:39:26.866000Z\", \"good_down_to\": -278, \"published_at\": \"2026-12-23T15:44:34.276664Z\", \"edge_threshold\": \"0.02\", \"canonical_game_id\": \"18caee0b-258e-497a-8552-001dc32692c1\", \"pinnacle_fair_prob\": \"0.75049295541920488218\", \"supersedes_pick_id\": null}"
+ },
+ {
+  "seq": 1003,
+  "kind": "pick",
+  "path": [
+   "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "b26e25346fc444f7907a2e52ffb9911b",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "facb69ff-8045-4ae3-b8e7-5cc6c7a4d361",
+  "event_id": null,
+  "row_hash": "40e000eba84ccc2383703e1e787fc383956e8fb778193862dc313f3c8bd34ad3",
+  "prev_hash": "ec8e206d5a197b353900f364866b64dc411e0293e96320b68f821d915ba6d888",
+  "entry_hash": "9f45089583dbd1302c766a41ae67308c9c3af8399cc4b19657c873d5ad91580f",
+  "hashed_text": "{\"v\": 1, \"ref\": null, \"kind\": \"pick\", \"pick_id\": \"facb69ff-8045-4ae3-b8e7-5cc6c7a4d361\", \"caught_up\": false, \"created_at\": \"2026-12-23T16:24:33.904184Z\"}\n{\"v\": 1, \"edge\": \"0.034609\", \"kind\": \"pick\", \"line\": null, \"side\": \"away\", \"price\": 190, \"sport\": \"CBB\", \"game_id\": \"5de0e938-d9a9-4b15-b379-de2339a8a1f8\", \"kickoff\": \"2026-12-23T18:00:00.000000Z\", \"pick_id\": \"facb69ff-8045-4ae3-b8e7-5cc6c7a4d361\", \"book_key\": \"betmgm\", \"pick_kind\": \"original\", \"detected_at\": \"2026-12-23T16:24:33.815586Z\", \"market_type\": \"h2h\", \"price_as_of\": \"2026-12-23T16:24:26.715000Z\", \"good_down_to\": 186, \"published_at\": \"2026-12-23T16:24:33.815586Z\", \"edge_threshold\": \"0.02\", \"canonical_game_id\": \"5de0e938-d9a9-4b15-b379-de2339a8a1f8\", \"pinnacle_fair_prob\": \"0.35676188218561099917\", \"supersedes_pick_id\": null}"
+ },
+ {
+  "seq": 1004,
+  "kind": "result",
+  "path": [
+   "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd"
+  ],
+  "salt": "9d0a12a4d89d40ca91a8d41d22b61443",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "facb69ff-8045-4ae3-b8e7-5cc6c7a4d361",
+  "event_id": null,
+  "row_hash": "7e0a3d94eb094bffd0a8074483f0654559bcb2400e7cdc50ee7e808977d0aac1",
+  "prev_hash": "40e000eba84ccc2383703e1e787fc383956e8fb778193862dc313f3c8bd34ad3",
+  "entry_hash": "6a57dedfe0ea9ea4591bf2c0f8a384d718857c1524ec8267a211a0145a524d6b",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"facb69ff-8045-4ae3-b8e7-5cc6c7a4d361\", \"caught_up\": false, \"created_at\": \"2026-12-23T20:10:33.500055Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 190, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"betmgm\", \"graded_at\": \"2026-12-23T20:10:33.404505+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 69, \"home_score\": 71, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"5de0e938-d9a9-4b15-b379-de2339a8a1f8\", \"supersedes_pick_id\": null}, \"pick_id\": \"facb69ff-8045-4ae3-b8e7-5cc6c7a4d361\", \"graded_at\": \"2026-12-23T20:10:33.404505Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ },
+ {
+  "seq": 1005,
+  "kind": "result",
+  "path": [],
+  "salt": "c6404c526d004bd3bc05bba26723ee91",
+  "chain": "pick",
+  "stamp": {
+   "id": 694,
+   "seq": 1005,
+   "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea"
+  },
+  "pick_id": "29efe326-f30a-4a92-b838-55083b1025b5",
+  "event_id": null,
+  "row_hash": "908da5b33349ac762ed14a23170716ab2d6159bca74896d2b61c9a93e54119ea",
+  "prev_hash": "7e0a3d94eb094bffd0a8074483f0654559bcb2400e7cdc50ee7e808977d0aac1",
+  "entry_hash": "37dc3ee100c8407156174962beb12898964dbcec92091614bfc51ddd91ce67cd",
+  "hashed_text": "{\"v\": 1, \"ref\": \"3\", \"kind\": \"result\", \"pick_id\": \"29efe326-f30a-4a92-b838-55083b1025b5\", \"caught_up\": false, \"created_at\": \"2026-12-23T21:05:21.606657Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"home\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": 240, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"ballybet\", \"graded_at\": \"2026-12-23T21:05:21.51067+00:00\", \"pick_kind\": \"original\", \"result_id\": 3, \"away_score\": 92, \"home_score\": 74, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"f23f1112-1baa-47f0-ad19-68bdda4102c5\", \"supersedes_pick_id\": null}, \"pick_id\": \"29efe326-f30a-4a92-b838-55083b1025b5\", \"graded_at\": \"2026-12-23T21:05:21.510670Z\", \"result_id\": 3, \"previous_result_id\": 1}"
+ }
+]
