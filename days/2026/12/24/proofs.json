@@ -1,0 +1,103 @@
+[
+ {
+  "seq": 44,
+  "kind": "config_event",
+  "path": [
+   "492ce216a18db22bff2a913ec2453d7907b6b96642caf143af33850e3fb632d0",
+   "a1b82656a7ca94eadfc3810ec2b0658c1093d2043aafbda20bb94a887643e07a",
+   "9f7706146a2ba4b94dbefbeb493b272c36a04e7acf9c46be3ac1082fa66cb7a8"
+  ],
+  "salt": "1ce8575e7a884670b9f9f0e54d261ad3",
+  "chain": "config",
+  "stamp": {
+   "id": 21,
+   "seq": 47,
+   "row_hash": "eb2ff11c15bcd7205d39d93cfb4753c1506702b9b04447b2507203caf3049b32"
+  },
+  "pick_id": null,
+  "event_id": 56,
+  "row_hash": "e310a250761d58491aaecfc3fe012a0f6377fb94a028a499b520454f6c92ad31",
+  "prev_hash": "b5efd104bc801f1624106120be63274b3d2393260b1438ad9f4db435991f9804",
+  "entry_hash": "d740c8e69fdb561ed78ea06d995a91de495d043bb9f4dba589946f1b313a1baa",
+  "hashed_text": "{\"v\": 1, \"kind\": \"config_event\", \"event_id\": 56, \"caught_up\": false, \"created_at\": \"2026-12-24T10:01:36.074885Z\"}\n{\"v\": 1, \"at\": \"2026-12-24T10:01:35.726677Z\", \"action\": \"config_change\", \"reason\": \"ev_pick gate checkpoint 2026-12-24\", \"details\": {\"rule\": \"n_clv >= 100 AND mean CLV > 0 AND t >= 2, per sport x market x pick kind, bands pooled\", \"cells\": 25, \"changed\": 0, \"control\": \"ev_pick_publication_cells\", \"passing\": 1, \"results\": [{\"n_clv\": 343, \"picks\": 358, \"sport\": \"CBB\", \"t_clv\": 7.6176, \"enabled\": true, \"mean_clv\": 0.027854, \"games_clv\": 343, \"gate_pass\": true, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": true}, {\"n_clv\": 20, \"picks\": 45, \"sport\": \"CBB\", \"t_clv\": 1.9022, \"enabled\": false, \"mean_clv\": 0.011437, \"games_clv\": 20, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CBB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 3, \"picks\": 15, \"sport\": \"CBB\", \"t_clv\": 3.0425, \"enabled\": false, \"mean_clv\": 0.017903, \"games_clv\": 3, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CBB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 11, \"picks\": 11, \"sport\": \"CFB\", \"t_clv\": 1.0124, \"enabled\": false, \"mean_clv\": 0.016374, \"games_clv\": 11, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CFB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CFB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CFB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"CFB\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 22, \"picks\": 22, \"sport\": \"NBA\", \"t_clv\": 0.1079, \"enabled\": false, \"mean_clv\": 0.002481, \"games_clv\": 22, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 2, \"sport\": \"NBA\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NBA\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 2, \"sport\": \"NBA\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NBA\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 14, \"picks\": 15, \"sport\": \"NFL\", \"t_clv\": 1.3411, \"enabled\": false, \"mean_clv\": 0.020902, \"games_clv\": 14, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NFL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NFL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 3, \"sport\": \"NFL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NFL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 1, \"picks\": 1, \"sport\": \"NHL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": 0.033879, \"games_clv\": 1, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"h2h\", \"previous_gate_pass\": false}, {\"n_clv\": 1, \"picks\": 1, \"sport\": \"NHL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": 0.039065, \"games_clv\": 1, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NHL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"spread\", \"previous_gate_pass\": false}, {\"n_clv\": 7, \"picks\": 8, \"sport\": \"NHL\", \"t_clv\": 6.0106, \"enabled\": false, \"mean_clv\": 0.024611, \"games_clv\": 7, \"gate_pass\": false, \"pick_kind\": \"original\", \"market_type\": \"total\", \"previous_gate_pass\": false}, {\"n_clv\": 0, \"picks\": 0, \"sport\": \"NHL\", \"t_clv\": null, \"enabled\": false, \"mean_clv\": null, \"games_clv\": 0, \"gate_pass\": false, \"pick_kind\": \"update\", \"market_type\": \"total\", \"previous_gate_pass\": false}], \"evaluated_at\": \"2026-12-24T10:01:35.726677+00:00\", \"checkpoint_on\": \"2026-12-24\"}, \"event_id\": 56}"
+ },
+ {
+  "seq": 45,
+  "kind": "config_event",
+  "path": [
+   "a1b82656a7ca94eadfc3810ec2b0658c1093d2043aafbda20bb94a887643e07a",
+   "9f7706146a2ba4b94dbefbeb493b272c36a04e7acf9c46be3ac1082fa66cb7a8"
+  ],
+  "salt": "7e881d1d200a42569df135a473afb133",
+  "chain": "config",
+  "stamp": {
+   "id": 21,
+   "seq": 47,
+   "row_hash": "eb2ff11c15bcd7205d39d93cfb4753c1506702b9b04447b2507203caf3049b32"
+  },
+  "pick_id": null,
+  "event_id": 58,
+  "row_hash": "a9daea86f0ad116d884d7ad4e497cf85057e7b118a46e14a5ad94d10cbc3ec44",
+  "prev_hash": "e310a250761d58491aaecfc3fe012a0f6377fb94a028a499b520454f6c92ad31",
+  "entry_hash": "492ce216a18db22bff2a913ec2453d7907b6b96642caf143af33850e3fb632d0",
+  "hashed_text": "{\"v\": 1, \"kind\": \"config_event\", \"event_id\": 58, \"caught_up\": false, \"created_at\": \"2026-12-24T20:24:43.349145Z\"}\n{\"v\": 1, \"at\": \"2026-12-24T20:24:43.335509Z\", \"action\": \"config_change\", \"reason\": \"opposite-side publication rule installed: a pick is not published against a published pick on the other side\", \"details\": {\"after\": {\"md5_prosrc\": \"5b80136b19165bc36b96cc24462cefbf\"}, \"before\": {\"md5_prosrc\": \"e0343a3179c22df4469d0d4f467e38bf\"}, \"change\": \"apply\", \"control\": \"fn_ev_pick_ledger_capture\", \"migration\": \"20261224140000\"}, \"event_id\": 58}"
+ },
+ {
+  "seq": 46,
+  "kind": "config_event",
+  "path": [
+   "9f7706146a2ba4b94dbefbeb493b272c36a04e7acf9c46be3ac1082fa66cb7a8"
+  ],
+  "salt": "d351619270d94defa030b71f3b79414b",
+  "chain": "config",
+  "stamp": {
+   "id": 21,
+   "seq": 47,
+   "row_hash": "eb2ff11c15bcd7205d39d93cfb4753c1506702b9b04447b2507203caf3049b32"
+  },
+  "pick_id": null,
+  "event_id": 60,
+  "row_hash": "50062d928aca665bd1d3af3bf6b75aded7dbd19cd1cbe2f861e244b52fa6880b",
+  "prev_hash": "a9daea86f0ad116d884d7ad4e497cf85057e7b118a46e14a5ad94d10cbc3ec44",
+  "entry_hash": "a1b82656a7ca94eadfc3810ec2b0658c1093d2043aafbda20bb94a887643e07a",
+  "hashed_text": "{\"v\": 1, \"kind\": \"config_event\", \"event_id\": 60, \"caught_up\": false, \"created_at\": \"2026-12-24T22:09:54.515324Z\"}\n{\"v\": 1, \"at\": \"2026-12-24T22:09:54.494962Z\", \"action\": \"config_change\", \"reason\": \"watchdog reinstatement now needs two recorded decisions, Venkat's and Xander's (20261224150000)\", \"details\": {\"after\": {\"reinstatement\": \"Venkat's and Xander's recorded decisions\", \"guard_md5_prosrc\": \"479731355b9ad4acc6018742c4a8e2be\"}, \"before\": {\"reinstatement\": \"Venkat's recorded decision\", \"guard_md5_prosrc\": \"0320e470a1491fcdbd6a39d1ade89dc5\"}, \"change\": \"apply\", \"control\": \"ev_pick_cell_watchdog\", \"decision\": \"Xander's list of 2026-12-24, agreed by Venkat\", \"migration\": \"20261224150000\"}, \"event_id\": 60}"
+ },
+ {
+  "seq": 47,
+  "kind": "config_event",
+  "path": [],
+  "salt": "040e71d9b0d34195ba33a35aa9359286",
+  "chain": "config",
+  "stamp": {
+   "id": 21,
+   "seq": 47,
+   "row_hash": "eb2ff11c15bcd7205d39d93cfb4753c1506702b9b04447b2507203caf3049b32"
+  },
+  "pick_id": null,
+  "event_id": 62,
+  "row_hash": "eb2ff11c15bcd7205d39d93cfb4753c1506702b9b04447b2507203caf3049b32",
+  "prev_hash": "50062d928aca665bd1d3af3bf6b75aded7dbd19cd1cbe2f861e244b52fa6880b",
+  "entry_hash": "9f7706146a2ba4b94dbefbeb493b272c36a04e7acf9c46be3ac1082fa66cb7a8",
+  "hashed_text": "{\"v\": 1, \"kind\": \"config_event\", \"event_id\": 62, \"caught_up\": false, \"created_at\": \"2026-12-24T22:30:10.869518Z\"}\n{\"v\": 1, \"at\": \"2026-12-24T22:30:10.852241Z\", \"action\": \"config_change\", \"reason\": \"fn_ev_pick_grade(p_limit) installed: one call attempts at most p_limit writes (20261224160000)\", \"details\": {\"after\": {\"fn_ev_pick_grade()\": \"7805a14ff2dbee0d2f04d4af95a0bdec\", \"fn_ev_pick_grade(integer)\": \"3b456ae1110c133069acc8f34e642c8c\"}, \"before\": {\"fn_ev_pick_grade()\": \"159554b686637f4f12c18ff48826d1ef\"}, \"change\": \"apply\", \"control\": \"fn_ev_pick_grade\", \"migration\": \"20261224160000\"}, \"event_id\": 62}"
+ },
+ {
+  "seq": 1010,
+  "kind": "result",
+  "path": [
+   "fb6b39d67998baa34d0e03626013083f61721ed7836365d746207c2a8dc16d1b"
+  ],
+  "salt": "2935215d485844ccb47e58244cea4fd5",
+  "chain": "pick",
+  "stamp": {
+   "id": 701,
+   "seq": 1011,
+   "row_hash": "962b05160696d883d641c4c3efb006f748018f7069202da1432a4bb3d341cce4"
+  },
+  "pick_id": "f424783a-3cb6-4c57-b0f4-36af4370b1c8",
+  "event_id": null,
+  "row_hash": "ea1e08fe6a738e4d74d352a131d3746e98c6c67ed74e916fee42b2176a1a6fc0",
+  "prev_hash": "29be757d6f7801df634727c82aa465bcb676a93a065525ec3fe60001f2d0cae5",
+  "entry_hash": "9e726ee3ac468e3ad04e4c3a25bcb5b2958ba204ddfa48aa4b3456989ffae232",
+  "hashed_text": "{\"v\": 1, \"ref\": \"2\", \"kind\": \"result\", \"pick_id\": \"f424783a-3cb6-4c57-b0f4-36af4370b1c8\", \"caught_up\": false, \"created_at\": \"2026-12-24T03:31:46.194010Z\"}\n{\"v\": 1, \"kind\": \"result\", \"grade\": {\"line\": null, \"side\": \"away\", \"guard\": \"fn_ev_pick_grade_guard 20261113120000\", \"price\": -275, \"written\": \"fn_ev_pick_grade\", \"book_key\": \"hardrockbet\", \"graded_at\": \"2026-12-24T03:31:46.155632+00:00\", \"pick_kind\": \"original\", \"result_id\": 2, \"away_score\": 75, \"home_score\": 68, \"game_status\": \"final\", \"market_type\": \"h2h\", \"void_reason\": null, \"score_game_id\": \"18caee0b-258e-497a-8552-001dc32692c1\", \"supersedes_pick_id\": null}, \"pick_id\": \"f424783a-3cb6-4c57-b0f4-36af4370b1c8\", \"graded_at\": \"2026-12-24T03:31:46.155632Z\", \"result_id\": 2, \"previous_result_id\": 1}"
+ }
+]
