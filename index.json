@@ -400,8 +400,9 @@
    "stamped_at": "2026-12-25T00:42:40Z"
   },
   {
-   "block_height": null,
+   "block_height": 981620,
    "config_changes": 1,
+   "confirmed_at": "2026-12-26T02:30:18Z",
    "day": "2026-12-25",
    "document_sha256": "de36e200f024c58548df0df5eb4ba098fe2802b22887ab7f79d1658f3a6cddb4",
    "events": 1,
@@ -412,7 +413,7 @@
     "proofs": "days/2026/12/25/proofs.json",
     "sha256": "days/2026/12/25/document.json.sha256"
    },
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "picks": 6,
    "published_picks": 0,
    "stamped_at": "2026-12-26T00:42:16Z"
