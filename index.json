@@ -436,6 +436,24 @@
    "picks": 12,
    "published_picks": 0,
    "stamped_at": "2026-12-27T00:44:49Z"
+  },
+  {
+   "block_height": null,
+   "config_changes": 1,
+   "day": "2026-12-27",
+   "document_sha256": "0635bb0d2170f672e6b4af25444e182063f17f5a35f139d0cd9a1e9e17ef5309",
+   "events": 1,
+   "files": {
+    "document": "days/2026/12/27/document.json",
+    "ots": "days/2026/12/27/document.json.ots",
+    "pending_ots": "days/2026/12/27/document.json.pending.ots",
+    "proofs": "days/2026/12/27/proofs.json",
+    "sha256": "days/2026/12/27/document.json.sha256"
+   },
+   "ots_status": "pending",
+   "picks": 13,
+   "published_picks": 0,
+   "stamped_at": "2026-12-28T00:45:49Z"
   }
  ],
  "hours": [
@@ -4105,6 +4123,19 @@
    "hour": "2026-12-27T22:00:00Z",
    "ots_status": "pending",
    "stamped_at": "2026-12-27T23:28:03Z"
+  },
+  {
+   "block_height": null,
+   "document_sha256": "5e0d1bce02cebdbbca4eaec25da7155a587b9ad8f0fee686d3d2ec73614d811b",
+   "files": {
+    "document": "hours/2026/12/27/23/document.json",
+    "ots": "hours/2026/12/27/23/document.json.ots",
+    "pending_ots": "hours/2026/12/27/23/document.json.pending.ots",
+    "sha256": "hours/2026/12/27/23/document.json.sha256"
+   },
+   "hour": "2026-12-27T23:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2026-12-28T00:45:51Z"
   }
  ],
  "repo": "https://github.com/venkatsurepa/handycapperz-record",
