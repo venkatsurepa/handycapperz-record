@@ -4910,6 +4910,19 @@
    "hour": "2026-12-31T05:00:00Z",
    "ots_status": "bitcoin",
    "stamped_at": "2026-12-31T06:38:26Z"
+  },
+  {
+   "block_height": null,
+   "document_sha256": "5406fa6d4c5403c1f35448a3034bdce28a0c6c8562234a56a28f4e332b593f53",
+   "files": {
+    "document": "hours/2026/12/31/10/document.json",
+    "ots": "hours/2026/12/31/10/document.json.ots",
+    "pending_ots": "hours/2026/12/31/10/document.json.pending.ots",
+    "sha256": "hours/2026/12/31/10/document.json.sha256"
+   },
+   "hour": "2026-12-31T10:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2026-12-31T11:27:43Z"
   }
  ],
  "repo": "https://github.com/venkatsurepa/handycapperz-record",
