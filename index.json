@@ -495,8 +495,9 @@
    "stamped_at": "2026-12-30T00:43:34Z"
   },
   {
-   "block_height": null,
+   "block_height": 982387,
    "config_changes": 1,
+   "confirmed_at": "2026-12-31T03:31:28Z",
    "day": "2026-12-30",
    "document_sha256": "9b31f7ca5a27f04b8f16736abf198571571464c1ee5af41a607dc18d37ea54c2",
    "events": 1,
@@ -507,7 +508,7 @@
     "proofs": "days/2026/12/30/proofs.json",
     "sha256": "days/2026/12/30/document.json.sha256"
    },
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "picks": 22,
    "published_picks": 9,
    "stamped_at": "2026-12-31T00:41:21Z"
@@ -4813,7 +4814,8 @@
    "stamped_at": "2026-12-30T23:27:55Z"
   },
   {
-   "block_height": null,
+   "block_height": 982387,
+   "confirmed_at": "2026-12-31T03:31:32Z",
    "document_sha256": "4bd42bd34cb0cbe40011028938bf29c05d89147b14cba38ab50f1dcd4d58f44e",
    "files": {
     "document": "hours/2026/12/30/23/document.json",
@@ -4822,11 +4824,12 @@
     "sha256": "hours/2026/12/30/23/document.json.sha256"
    },
    "hour": "2026-12-30T23:00:00Z",
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "stamped_at": "2026-12-31T00:41:23Z"
   },
   {
-   "block_height": null,
+   "block_height": 982387,
+   "confirmed_at": "2026-12-31T03:31:36Z",
    "document_sha256": "11c93533225d54b3a36fa5b5b0775a15f22d185fcc3a1fbe5f123ccf5488a6c8",
    "files": {
     "document": "hours/2026/12/31/00/document.json",
@@ -4835,7 +4838,7 @@
     "sha256": "hours/2026/12/31/00/document.json.sha256"
    },
    "hour": "2026-12-31T00:00:00Z",
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "stamped_at": "2026-12-31T01:27:46Z"
   },
   {
