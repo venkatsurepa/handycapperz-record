@@ -5010,7 +5010,8 @@
    "stamped_at": "2026-12-31T18:30:03Z"
   },
   {
-   "block_height": null,
+   "block_height": 982511,
+   "confirmed_at": "2026-12-31T21:27:59Z",
    "document_sha256": "f7f20cca1099f1d28d91fc751ac62f42c0e6be0fef792bf64b2232a05583b8a1",
    "files": {
     "document": "hours/2026/12/31/18/document.json",
@@ -5019,11 +5020,12 @@
     "sha256": "hours/2026/12/31/18/document.json.sha256"
    },
    "hour": "2026-12-31T18:00:00Z",
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "stamped_at": "2026-12-31T19:27:49Z"
   },
   {
-   "block_height": null,
+   "block_height": 982512,
+   "confirmed_at": "2026-12-31T21:28:03Z",
    "document_sha256": "faf39c4e8bc902ebae76bf5d7c842f8184741ac4ef75f1b31c846b3afb61b26e",
    "files": {
     "document": "hours/2026/12/31/19/document.json",
@@ -5032,7 +5034,7 @@
     "sha256": "hours/2026/12/31/19/document.json.sha256"
    },
    "hour": "2026-12-31T19:00:00Z",
-   "ots_status": "pending",
+   "ots_status": "bitcoin",
    "stamped_at": "2026-12-31T20:28:04Z"
   },
   {
