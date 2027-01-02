@@ -531,6 +531,24 @@
    "picks": 30,
    "published_picks": 6,
    "stamped_at": "2027-01-01T00:47:06Z"
+  },
+  {
+   "block_height": null,
+   "config_changes": 1,
+   "day": "2027-01-01",
+   "document_sha256": "b24e9933a0d6eda38367416c2dfa08b1df17e9f972f7a0e228da73639345df57",
+   "events": 1,
+   "files": {
+    "document": "days/2027/01/01/document.json",
+    "ots": "days/2027/01/01/document.json.ots",
+    "pending_ots": "days/2027/01/01/document.json.pending.ots",
+    "proofs": "days/2027/01/01/proofs.json",
+    "sha256": "days/2027/01/01/document.json.sha256"
+   },
+   "ots_status": "pending",
+   "picks": 14,
+   "published_picks": 2,
+   "stamped_at": "2027-01-02T00:41:16Z"
   }
  ],
  "hours": [
