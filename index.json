@@ -5422,6 +5422,19 @@
    "hour": "2027-01-02T09:00:00Z",
    "ots_status": "pending",
    "stamped_at": "2027-01-02T10:28:13Z"
+  },
+  {
+   "block_height": null,
+   "document_sha256": "e4726cbc1e7cbdbc81d8102112d973f4905fa18dbb626af9228c3da67b1b659b",
+   "files": {
+    "document": "hours/2027/01/02/10/document.json",
+    "ots": "hours/2027/01/02/10/document.json.ots",
+    "pending_ots": "hours/2027/01/02/10/document.json.pending.ots",
+    "sha256": "hours/2027/01/02/10/document.json.sha256"
+   },
+   "hour": "2027-01-02T10:00:00Z",
+   "ots_status": "pending",
+   "stamped_at": "2027-01-02T11:27:49Z"
   }
  ],
  "repo": "https://github.com/venkatsurepa/handycapperz-record",
